@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>阅读 - 蜉蝣阁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="reading-wrapper">
+      <div class="reading-header">
+        <div class="reading-nav">
+          <a href="index.html" class="back-link">← 蜉蝣阁</a>
+          <h2 id="chapter-title" class="reading-title">章节标题</h2>
+          <div class="nav-buttons">
+            <a id="prev-btn" href="#" class="nav-btn disabled">上一章</a>
+            <a id="next-btn" href="#" class="nav-btn disabled">下一章</a>
+          </div>
+        </div>
+      </div>
+      
+      <main>
+        <div id="reading-content" class="reading-content">
+          <div class="loading">加载中...</div>
+        </div>
+      </main>
+      
+      <div class="reading-footer">
+        <div class="footer-nav">
+          <a id="prev-btn-bottom" href="#" class="nav-btn disabled">← 上一章</a>
+          <a id="next-btn-bottom" href="#" class="nav-btn disabled">下一章 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="novels.js"></script>
+  <script src="read.js"></script>
+</body>
+</html>
